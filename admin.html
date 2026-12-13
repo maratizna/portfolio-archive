@@ -436,6 +436,7 @@ details.token-help li{margin-bottom:3px}
 <script>
 (function(){
   "use strict";
+  if ("scrollRestoration" in history) history.scrollRestoration = "manual";
 
   var API = "https://api.github.com";
   var LS_TOKEN = "portfolio_admin_token";
@@ -1068,6 +1069,7 @@ details.token-help li{margin-bottom:3px}
     });
   }
   function init(){
+    window.scrollTo(0, 0);
     var savedToken = localStorage.getItem(LS_TOKEN) || "";
     var savedRepo = localStorage.getItem(LS_REPO) || "";
     var savedBranch = localStorage.getItem(LS_BRANCH) || "";
